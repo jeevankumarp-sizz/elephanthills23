@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Smooth scrolling for anchor navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Offset scroll targets so sticky navbar doesn't overlap */
+section[id] {
+  scroll-margin-top: 5rem;
+}
